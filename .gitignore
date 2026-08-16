@@ -1,0 +1,17 @@
+# IDEA
+.idea/
+*.iml
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Java
+*.class
+
+
+
+
+
+
